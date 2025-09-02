@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secret Code Breaker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>🔐 Secret Code Breaker</h1>
+    <p class="rules">
+      Crack the 6-digit secret code! Digits are between 0–9 and never repeat.  
+      You have <strong>15 attempts</strong>.  
+      After each try, you’ll see colored hints:  
+      🟩 = correct digit in correct place | 🟧 = digit exists but wrong place | ⬜ = not in code.  
+      Hints are sorted by priority (greens first, then oranges, then greys).  
+    </p>
+
+    <h2 id="attempts-left">Attempts Left: 15</h2>
+
+    <div id="attempts"></div>
+
+    <div class="input-area">
+      <div class="slots" id="input-slots"></div>
+      <button id="submit-btn">Submit</button>
+    </div>
+
+    <div id="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
